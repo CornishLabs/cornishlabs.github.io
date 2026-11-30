@@ -10,7 +10,7 @@
   authors: Philip D. Gregory, Jonathan M. Mortlock, Daniel K. Ruttley, Simon L. Cornish
   description: We review the experimental advances over the past two decades that have brought ultracold molecules under full quantum control.
   link:
-    url: https://arxiv.org/abs/2607.25519
+    url: https://doi.org/10.48550/arXiv.2607.25519
     display: arXiv:2607.25519 (2026)
   highlight: 0
   lab: microscope
@@ -20,7 +20,7 @@
   authors: Daniel K. Ruttley, Tom R. Hepworth, Juan M. García-Garrido, Caleb J. H. Rich, Rosario González-Férez, Alexander Guttridge, Simon L. Cornish
   description: We engineer a coherent quantum interface between an individual Rydberg atom and an individual polar molecule using resonant dipolar interactions.
   link:
-    url: https://arxiv.org/abs/2607.15976
+    url: https://doi.org/10.48550/arXiv.2607.15976
     display: arXiv:2607.15976 (2026)
   highlight: 1
   lab: tweezers
